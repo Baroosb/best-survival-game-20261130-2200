@@ -1,0 +1,25 @@
+/* Emberfall Wilds page shell: centre the 1280x800 canvas on a deep
+   forest backdrop with a soft radial glow, no margins or scrollbars. */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #16240f;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(ellipse at 50% 42%, #2c4a20 0%, #1a2f12 55%, #0f1c09 100%);
+  font-family: system-ui, sans-serif;
+}
+
+canvas {
+  display: block;
+  width: 1280px;
+  height: 800px;
+  background: #79a84e;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+}
